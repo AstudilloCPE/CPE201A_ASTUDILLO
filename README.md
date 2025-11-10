@@ -1,2 +1,3 @@
 # CPE201A_ASTUDILLO
-This repository is only for CPE201A
+Hello, This repository is only for CPE201A. Apart of Lab Activity No. 14
+
